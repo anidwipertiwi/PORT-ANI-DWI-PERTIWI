@@ -1,0 +1,24 @@
+{
+  "name": "portfolio_ani",
+  "version": "1.0.0",
+  "description": "Portfolio website for ANI DWI PERTIWI - Mahasiswa Baru Fasilkom UNSUB",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "build": "npx tailwindcss -i ./src/input.css -o ./src/output.css --minify"
+  },
+  "keywords": [
+    "portfolio",
+    "ani",
+    "dwi",
+    "pertiwi",
+    "fasilkom",
+    "unsub"
+  ],
+  "author": "ANI DWI PERTIWI",
+  "license": "ISC",
+  "dependencies": {
+    "tailwindcss": "^3.4.0"
+  },
+  "devDependencies": {}
+}
